@@ -1,0 +1,352 @@
+.galeria {
+    width: 95%;
+    max-width: 1400px;
+    margin: 40px auto;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.rectangulo {
+    flex: 1;
+    height: 350px;
+    border: 2px solid #FFB02E;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #eeeeee;
+    cursor: pointer;
+
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease,
+                border-color 0.4s ease;
+}
+.rectangulo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+
+    transition: transform 0.5s ease,
+                filter 0.5s ease;
+}
+
+.rectangulo:hover {
+    transform: translateY(-8px) scale(1.03);
+    border-color: #1677c8;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+.rectangulo:hover img {
+    transform: scale(1.12);
+    filter: brightness(1.08);
+}
+
+@media (max-width: 700px) {
+    .galeria {
+        flex-direction: column;
+    }
+
+    .rectangulo {
+        flex: auto;
+        width: 100%;
+        height: 250px;
+    }
+}
+
+
+/* SECCION PRINCIPAL */
+.servicios {
+    width: 100%;
+    min-height: 85vh;
+    padding: 50px 5% 60px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* CONTENEDOR DE LAS 3 IMAGENES */
+.contenedor-servicios {
+    width: 100%;
+    max-width: 1750px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+}
+
+/* TARJETAS */
+.tarjeta {
+    width: 100%;
+    overflow: hidden;
+    border: 2px solid #f59b23;
+    border-radius: 13px;
+    background: white;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* IMAGENES */
+.tarjeta img {
+    width: 100%;
+    height: 68vh;
+    min-height: 350px;
+    max-height: 500px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+/* EFECTO AL PASAR EL MOUSE */
+.tarjeta:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.tarjeta:hover img {
+    transform: scale(1.04);
+}
+
+/* TEXTO */
+.contenido {
+    padding: 22px 20px 25px;
+}
+
+.contenido h2 {
+    font-size: 25px;
+    color: #222;
+    margin: 0 0 12px;
+}
+
+.contenido p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #555;
+    margin: 0;
+}
+
+/* ADAPTACION PARA TABLETS */
+@media (max-width: 1000px) {
+    .contenedor-servicios {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tarjeta img {
+        height: 380px;
+    }
+}
+
+/* ADAPTACION PARA CELULARES */
+@media (max-width: 650px) {
+    .servicios {
+        padding: 25px 5%;
+    }
+
+    .contenedor-servicios {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .tarjeta img {
+        height: 300px;
+        min-height: 0;
+    }
+
+    .contenido h2 {
+        font-size: 22px;
+    }
+
+    .contenido p {
+        font-size: 16px;
+    }
+}
+
+/* Estilo para el contenedor del título (recuadro rectangular) */
+.titulo-seccion-contenedor {
+    max-width: 1300px; /* Debe coincidir con el ancho máximo de tus secciones */
+    margin: 40px auto 20px auto; /* Centrado horizontal y separación arriba/abajo */
+    padding: 20px;
+    border: 1px solid #ccc; /* El borde sutil del recuadro que muestras */
+    border-radius: 6px;
+    background-color: #fff;
+    text-align: center; /* Centra el texto dentro del recuadro */
+}
+
+/* Estilo del texto del título */
+.titulo-seccion {
+    font-size: 34px;
+    color: #f59b23;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Estilos generales de la sección */
+.seccion-destacada {
+    border-top: 2px solid #20005d;
+    padding: 60px 20px;
+    background-color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Contenedor principal en dos columnas */
+.contenedor {
+    max-width: 1300px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+/* Columna de la imagen (mucho más grande) */
+.columna-imagen {
+    flex: 1.4; /* Mayor proporción de espacio para la imagen */
+}
+
+.columna-imagen img {
+    width: 100%;
+    height: 440px; /* Altura ampliada considerablemente */
+    object-fit: cover;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    display: block;
+}
+
+/* Columna de texto */
+.columna-contenido {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.columna-contenido h2 {
+    font-size: 32px;
+    color: #222;
+    margin-bottom: 15px;
+}
+
+.columna-contenido p {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* Estilo del botón */
+.boton-accion {
+    display: inline-block;
+    padding: 12px 32px;
+    background-color: #f39c12;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    border: 1px solid #f39c12;
+    transition: 0.3s ease;
+}
+
+.boton-accion:hover {
+    background-color: transparent;
+    color: #f39c12;
+}
+
+/* Diseño adaptable para celulares */
+@media (max-width: 768px) {
+    .contenedor {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .columna-imagen, .columna-contenido {
+        width: 100%;
+    }
+    .columna-imagen img {
+        height: 280px; /* Ajuste proporcional para pantallas pequeñas */
+    }
+}
+
+/* 4. Footer */
+.footer-principal {
+    background: #2c3e50;
+    color: #fff;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+.footer-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #45627d;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+.logo-texto {
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+.iconos-redes {
+    display: flex;
+    gap: 15px;
+}
+.circulo {
+    width: 35px;
+    height: 35px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+}
+.footer-grid {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+.footer-caja-imagen {
+    flex: 1;
+}
+.footer-caja-imagen img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #45627d;
+}
+.footer-texto {
+    flex: 1;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #ecf0f1;
+}
+
+.circulos-juntos {
+  display: flex;
+  align-items: center;
+  /* Pon 0px para que se toquen borde con borde, o 4px para una separación mínima */
+  gap: 2px; 
+}
+
+.circulo-item {
+  width: 38px;
+  height: 38px;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  text-decoration: none;
+  overflow: hidden; /* Evita que la imagen se salga del círculo */
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+/* Ajuste para cuando pones una imagen dentro */
+.circulo-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Hace que la imagen llene el círculo sin deformarse */
+}
+
+/* Efecto al pasar el ratón */
+.circulo-item:hover {
+  background-color: #ffffff;
+  color: #2c3e50;
+  transform: scale(1.08); /* Crece ligeramente al señalarlo */
+  z-index: 2; /* Asegura que quede por encima si están muy pegados */
+}

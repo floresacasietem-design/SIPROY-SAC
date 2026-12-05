@@ -1,0 +1,172 @@
+*{
+    margin: 0px;
+    padding: 1px;
+}
+
+body{
+
+  font-family: sans-serif;
+
+  font-size: 15px;
+
+  background: linear-gradient(rgb(255, 255, 255),
+
+  rgb(255, 255, 255));
+
+}
+
+h3{
+
+display: none;
+
+}
+
+nav{
+
+align-items: center;
+
+margin: 1px;
+
+width: 100%;
+
+}
+
+nav ul li{
+
+  display: inline-block;
+
+  padding: 8px;
+
+  color: white;
+
+  background: #FFB02E;
+
+}
+
+nav ul{
+
+  list-style: none;
+
+  background: #FFB02E;
+
+}
+
+nav ul li:hover{
+
+  font-family: Arial, Helvetica, sans-serif;
+
+  display: inline-block;
+
+  padding: 4px;
+
+  background: white;
+
+  color: black;
+
+}
+
+section{
+
+  background: none;
+
+font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+margin: auto;
+
+width: auto;
+
+align-items: center;
+
+color: white;
+
+font-size: 25px;
+
+padding: 15px;
+
+}
+
+h2{
+
+  font-size: 25px;
+
+  color: black;
+
+  font-family: none;
+
+}
+
+h2:hover{
+
+  padding: 2px;
+
+  color: red;
+
+}
+
+section{
+
+  width: 100%;
+
+  margin: auto;
+
+  text-align: center;
+
+}
+
+section ul{
+
+  width: 100%;
+
+  list-style: none;
+
+}
+
+section ul li{
+
+  text-align: center;
+
+  font-family: sans-serif;
+
+  color: aqua;
+
+  background-color: white;
+
+  display: inline-block;
+
+  padding: 1.8%;
+
+
+
+}
+
+section ul li{
+
+  background: none;
+
+  border-radius: 5px;
+
+  -moz-border-radius: 35px;
+
+  -webkit-border-radius: 35px;
+
+}
+
+table tr td a img:hover{
+
+  max-width: 100%;
+
+  background-color: transparent;
+
+}
+
+section ul li a img:hover{
+
+  background-color: rgb(5, 5, 5);
+
+  border-radius: 5px;
+
+  -moz-border-radius: 35px;
+
+  -webkit-border-radius: 35px;
+
+}

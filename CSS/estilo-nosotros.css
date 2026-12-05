@@ -1,0 +1,182 @@
+/* Contenedor general de pantalla ancha */
+.contenedor-ancho {
+    max-width: 1500px; 
+    margin: 0 auto;
+    padding: 30px 40px;
+}
+
+/* Botón reutilizable */
+.btn {
+    display: inline-block;
+    padding: 12px 32px;
+    background-color: #f39c12;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 300;
+    font-size: 28px;
+    border-radius: 5px;
+    border: 1px solid #f39c12;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background-color: transparent;
+    color: #f39c12;
+}
+
+/* 1. Tres columnas superiores */
+.seccion-tres-columnas {
+    border-bottom: 2px solid #ddd;
+    background: #fff;
+}
+.seccion-tres-columnas .contenedor-ancho {
+    display: flex;
+    gap: 30px;
+}
+.tarjeta-superior {
+    flex: 1;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    overflow: hidden;
+    padding: 5px;
+    background: #fff;
+    text-align: center;
+}
+.tarjeta-superior img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+.tarjeta-superior h3 {
+    font-size: 20px;
+    color: #222;
+}
+
+/* 2. Dos bloques medianos */
+.seccion-dos-columnas {
+    border-bottom: 2px solid #ddd;
+    background: #fdfdfd;
+}
+.grid-dos {
+    display: flex;
+    gap: 40px;
+}
+.bloque-mediano {
+    flex: 1;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    border: 1px solid #ccc;
+    padding: 25px;
+    border-radius: 8px;
+    background: #fff;
+}
+.bloque-mediano img {
+    width: 45%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+.contenido-mediano {
+    flex: 1;
+}
+.contenido-mediano h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+.contenido-mediano p {
+    font-size: 20px;
+    color: #555;
+    line-height: 1.5;
+}
+
+/* 3. Sección principal grande (Imagen Gigante) */
+.seccion-principal-grande {
+    border-bottom: 2px solid #ddd;
+    background: #fff;
+    padding: 40px 0;
+}
+.flex-grande {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+.imagen-gigante {
+    flex: 1.4;
+}
+.imagen-gigante img {
+    width: 100%;
+    height: 520px; /* Imagen grande para casi llenar la pantalla de la PC */
+    object-fit: cover;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    display: block;
+}
+.texto-gigante {
+    flex: 1;
+}
+.texto-gigante h2 {
+    font-size: 38px;
+    color: #222;
+    margin-bottom: 20px;
+}
+.texto-gigante p {
+    font-size: 19px;
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+/* 4. Footer */
+.footer-principal {
+    background: #2c3e50;
+    color: #fff;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+.footer-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #45627d;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+.logo-texto {
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+.iconos-redes {
+    display: flex;
+    gap: 15px;
+}
+.circulo {
+    width: 35px;
+    height: 35px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+}
+.footer-grid {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+.footer-caja-imagen {
+    flex: 1;
+}
+.footer-caja-imagen img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #45627d;
+}
+.footer-texto {
+    flex: 1;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #ecf0f1;
+}

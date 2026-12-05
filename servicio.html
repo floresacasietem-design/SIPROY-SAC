@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIPROY</title>
+    <link rel="shortcut icon" href="imagenes/footer.png">
+    <link rel="stylesheet" href="CSS/estilo-web.css">
+    <link rel="stylesheet" href="CSS-Footer/Estilo-Footer.css">
+    <link rel="stylesheet" href="CSS/estilo-index.css">
+    <link rel="stylesheet" href="CSS/estilo-servicios.css">
+</head>
+<body>
+    <header>
+        <center><a href="index.html"><img src="imagenes/logo.png"10%"></a></center>
+    </header>
+    <nav>
+        <h3>&nbsp;<menu></menu></h3>
+        <ul><center>
+            <a href="index.html"><li>Inicio</li></a>
+            <a href="Nosotros.html"><li>Nosotros</li></a>
+            <a href="servicio.html"><li>Servicio</li></a>
+            <a href="contacto.html"><li>Contacto</li></a>
+        </center>
+        </ul>
+    </nav>
+    <section>
+        <CENTER>
+        <img src="imagenes/servicio.png" width="100%">
+        </CENTER>
+    </section>
+
+    
+<section class="servicios-info">
+
+    <div class="servicio-item">
+
+        <div class="servicio-foto">
+            <img src="imagenes/Mantenimiento eléctrico industrial de precisión.png" alt="Tableros eléctricos">
+        </div>
+
+        <div class="servicio-descripcion">
+            <span>01 — SERVICIOS ELÉCTRICOS</span>
+
+            <h2>Revisión detallada de tableros eléctricos y sistemas de alta tensión</h2>
+
+            <p>
+                Inspección y evaluación de tableros eléctricos
+                e instalaciones de alta tensión, identificando
+                posibles anomalías y verificando sus condiciones
+                de funcionamiento y seguridad.
+            </p>
+        </div>
+
+    </div>
+
+
+    <div class="servicio-item">
+
+        <div class="servicio-foto">
+            <img src="imagenes/Instalación eléctrica industrial moderna.png" alt="Redes eléctricas industriales">
+        </div>
+
+        <div class="servicio-descripcion">
+            <span>02 — INSTALACIONES INDUSTRIALES</span>
+
+            <h2>Desarrollo y montaje de redes eléctricas industriales seguras</h2>
+
+            <p>
+                Desarrollo e implementación de redes eléctricas
+                para entornos industriales, considerando las
+                necesidades de cada instalación y buscando
+                soluciones eficientes y confiables.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+    <section class="seccion-servicios-pro">
+  <div class="contenedor-grid">
+    
+    <!-- SERVICIO 1: Redes Eléctricas -->
+    <div class="card-servicio">
+      <div class="card-header">
+        <div class="imagen-box">
+          <img src="imagenes/Desarrollo y montaje seguro.jpg" alt="Redes eléctricas industriales">
+        </div>
+        <div class="titulos-box">
+          <h3>Redes Eléctricas Industriales</h3>
+          <span class="subtitulo">Desarrollo y montaje seguro</span>
+        </div>
+      </div>
+      <p class="descripcion">
+        Diseño, cálculo, tendido y montaje electromecánico de redes de distribución en baja y media tensión bajo protocolos estrictos de seguridad industrial.
+      </p>
+      <button class="btn-solicitar" onclick="abrirMensaje()">
+    Solicitar servicio
+</button>
+<div id="ventanaServicio" class="fondo-modal">
+
+    <div class="ventana-contenido">
+
+        <button class="cerrar" onclick="cerrarMensaje()">×</button>
+
+        <span class="etiqueta">SIPROY S.A.C.</span>
+
+        <h2>¡Estamos listos para ayudarte!</h2>
+
+        <p>
+            Gracias por tu interés en nuestros servicios.
+            Nuestro equipo está preparado para brindarte
+            soluciones profesionales y confiables.
+        </p>
+
+        <p class="pregunta">
+            ¿Deseas solicitar información sobre nuestros servicios?
+        </p>
+
+        <button class="btn-aceptar" onclick="contactarServicio()">
+            Sí, deseo información
+        </button>
+
+        <button class="btn-cancelar" onclick="cerrarMensaje()">
+            Ahora no
+        </button>
+
+    </div>
+
+</div>
+<script>
+function abrirMensaje() {
+    document.getElementById("ventanaServicio").style.display = "flex";
+}
+
+function cerrarMensaje() {
+    document.getElementById("ventanaServicio").style.display = "none";
+}
+
+function contactarServicio() {
+    window.open("https://wa.me/519XXXXXXXX", "_blank");
+    cerrarMensaje();
+}
+</script>
+    </div>
+
+    <!-- SERVICIO 2: Tableros y Subestaciones -->
+    <div class="card-servicio">
+      <div class="card-header">
+        <div class="imagen-box">
+          <img src="imagenes/Fabricación y equipamiento.jpg" alt="Tableros eléctricos">
+        </div>
+        <div class="titulos-box">
+          <h3>Tableros y Subestaciones</h3>
+          <span class="subtitulo">Fabricación y equipamiento</span>
+        </div>
+      </div>
+      <p class="descripcion">
+        Ensamblaje, cableado estructurado, integración de componentes de protección y pruebas de aislamiento en tableros y subestaciones eléctricas.
+      </p>
+      <button class="btn-solicitar" onclick="abrirMensaje()">
+    Solicitar servicio
+</button>
+<div id="ventanaServicio" class="fondo-modal">
+
+    <div class="ventana-contenido">
+
+        <button class="cerrar" onclick="cerrarMensaje()">×</button>
+
+        <span class="etiqueta">SIPROY S.A.C.</span>
+
+        <h2>¡Estamos listos para ayudarte!</h2>
+
+        <p>
+            Gracias por tu interés en nuestros servicios.
+            Nuestro equipo está preparado para brindarte
+            soluciones profesionales y confiables.
+        </p>
+
+        <p class="pregunta">
+            ¿Deseas solicitar información sobre nuestros servicios?
+        </p>
+
+        <button class="btn-aceptar" onclick="contactarServicio()">
+            Sí, deseo información
+        </button>
+
+        <button class="btn-cancelar" onclick="cerrarMensaje()">
+            Ahora no
+        </button>
+
+    </div>
+
+</div>
+<script>
+function abrirMensaje() {
+    document.getElementById("ventanaServicio").style.display = "flex";
+}
+
+function cerrarMensaje() {
+    document.getElementById("ventanaServicio").style.display = "none";
+}
+
+function contactarServicio() {
+    window.open("https://wa.me/519XXXXXXXX", "_blank");
+    cerrarMensaje();
+}
+</script>
+    </div>
+
+    <!-- SERVICIO 3: Sistemas de Puesta a Tierra -->
+    <div class="card-servicio">
+      <div class="card-header">
+        <div class="imagen-box">
+          <img src="imagenes/Protección y certificación.jpg" alt="Sistema puesta a tierra">
+        </div>
+        <div class="titulos-box">
+          <h3>Sistemas de Puesta a Tierra</h3>
+          <span class="subtitulo">Protección y certificación</span>
+        </div>
+      </div>
+      <p class="descripcion">
+        Construcción de mallas y pozos a tierra, instalación de pararrayos y mediciones de resistividad con telurómetro certificado para cumplir normativas.
+      </p>
+      <button class="btn-solicitar" onclick="abrirMensaje()">
+    Solicitar servicio
+</button>
+<div id="ventanaServicio" class="fondo-modal">
+
+    <div class="ventana-contenido">
+
+        <button class="cerrar" onclick="cerrarMensaje()">×</button>
+
+        <span class="etiqueta">SIPROY S.A.C.</span>
+
+        <h2>¡Estamos listos para ayudarte!</h2>
+
+        <p>
+            Gracias por tu interés en nuestros servicios.
+            Nuestro equipo está preparado para brindarte
+            soluciones profesionales y confiables.
+        </p>
+
+        <p class="pregunta">
+            ¿Deseas solicitar información sobre nuestros servicios?
+        </p>
+
+        <button class="btn-aceptar" onclick="contactarServicio()">
+            Sí, deseo información
+        </button>
+
+        <button class="btn-cancelar" onclick="cerrarMensaje()">
+            Ahora no
+        </button>
+
+    </div>
+
+</div>
+<script>
+function abrirMensaje() {
+    document.getElementById("ventanaServicio").style.display = "flex";
+}
+
+function cerrarMensaje() {
+    document.getElementById("ventanaServicio").style.display = "none";
+}
+
+function contactarServicio() {
+    window.open("https://wa.me/519XXXXXXXX", "_blank");
+    cerrarMensaje();
+}
+</script>
+    </div>
+
+    <!-- SERVICIO 4: Automatización y Control -->
+    <div class="card-servicio">
+      <div class="card-header">
+        <div class="imagen-box">
+          <img src="imagenes/Eficiencia para plantas.0YCYrIybEeN4DdX6aPD-3wHaEo" alt="Automatización industrial">
+        </div>
+        <div class="titulos-box">
+          <h3>Automatización y Control</h3>
+          <span class="subtitulo">Eficiencia para plantas</span>
+        </div>
+      </div>
+      <p class="descripcion">
+        Implementación de PLCs, variadores y sistemas SCADA para maximizar el rendimiento operativo, logrando eficiencia energética en tiempo real.
+      </p>
+      <button class="btn-solicitar" onclick="abrirMensaje()">
+    Solicitar servicio
+</button>
+<div id="ventanaServicio" class="fondo-modal">
+
+    <div class="ventana-contenido">
+
+        <button class="cerrar" onclick="cerrarMensaje()">×</button>
+
+        <span class="etiqueta">SIPROY S.A.C.</span>
+
+        <h2>¡Estamos listos para ayudarte!</h2>
+
+        <p>
+            Gracias por tu interés en nuestros servicios.
+            Nuestro equipo está preparado para brindarte
+            soluciones profesionales y confiables.
+        </p>
+
+        <p class="pregunta">
+            ¿Deseas solicitar información sobre nuestros servicios?
+        </p>
+
+        <button class="btn-aceptar" onclick="contactarServicio()">
+            Sí, deseo información
+        </button>
+
+        <button class="btn-cancelar" onclick="cerrarMensaje()">
+            Ahora no
+        </button>
+
+    </div>
+
+</div>
+<script>
+function abrirMensaje() {
+    document.getElementById("ventanaServicio").style.display = "flex";
+}
+
+function cerrarMensaje() {
+    document.getElementById("ventanaServicio").style.display = "none";
+}
+
+function contactarServicio() {
+    window.open("https://wa.me/519XXXXXXXX", "_blank");
+    cerrarMensaje();
+}
+</script>
+    </div>
+
+    <!-- SERVICIO DESTACADO INFERIOR (Ancho completo) -->
+    <div class="card-servicio card-inferior">
+      <div class="imagen-box-ancha">
+        <img src="imagenes/ultimo.png" alt="Equipo técnico especializado">
+      </div>
+      <div class="contenido-inferior">
+        <h3>Proyectos Integrales en Todo el Territorio Nacional</h3>
+        <p>
+          Contamos con un equipo de profesionales calificados y técnicos especializados, en constante capacitación, que nos permite atender proyectos en todo el país, adaptándonos a las necesidades de cada cliente, ya sea del sector privado o estatal[cite: 2].
+        </p>
+        <button class="btn-cotizar" onclick="document.getElementById('cotizacion').showModal()">
+    Cotizar proyecto
+</button>
+
+<dialog id="cotizacion" class="modal-elegante">
+
+    <button class="cerrar-modal"
+            onclick="document.getElementById('cotizacion').close()">
+        &times;
+    </button>
+
+    <span class="linea-dorada"></span>
+
+    <span class="subtitulo-modal">SIPROY S.A.C.</span>
+
+    <h2>Hagamos realidad tu proyecto</h2>
+
+    <p>
+        Estamos preparados para conocer tus necesidades
+        y ofrecerte soluciones de ingeniería adaptadas
+        a los requerimientos de tu empresa.
+    </p>
+
+    <div class="opciones-proyecto">
+
+        <div class="opcion">
+            <span>01</span>
+            <div>
+                <h3>Cuéntanos tu proyecto</h3>
+                <p>Describe brevemente qué necesitas desarrollar.</p>
+            </div>
+        </div>
+
+        <div class="opcion">
+            <span>02</span>
+            <div>
+                <h3>Evaluamos tus necesidades</h3>
+                <p>Conoceremos los requerimientos de tu empresa.</p>
+            </div>
+        </div>
+
+        <div class="opcion">
+            <span>03</span>
+            <div>
+                <h3>Preparamos tu cotización</h3>
+                <p>Podrás recibir una propuesta acorde a tu proyecto.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <a href="https://wa.me/519XXXXXXXX"
+       target="_blank"
+       class="contacto-modal">
+        Consultar por WhatsApp
+        <span>→</span>
+    </a>
+
+    <button class="volver-modal"
+            onclick="document.getElementById('cotizacion').close()">
+        Volver a la página
+    </button>
+
+</dialog>
+
+<script>
+const ventana = document.getElementById('cotizacion');
+
+ventana.addEventListener('click', function(e) {
+    if (e.target === ventana) {
+        ventana.close();
+    }
+});
+</script>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+    
+
+        <footer class="footer-principal">
+        <div class="contenedor-ancho">
+            <div class="footer-header">
+                <span class="logo-texto">SIPROY</span>
+            <div class="circulos-juntos">
+  <!-- Opción A: Con Icono -->
+  <a href="https://whatsapp.com" target="_blank" class="circulo-item">
+    <img src="imagenes/icono_whatsapp_blanco.png" alt="whatsapp">
+  </a>
+
+  <!-- Opción B: Con Imagen -->
+  <a href="https://facebook.com" target="_blank" class="circulo-item">
+    <img src="imagenes/icono_facebook_blanco.png" alt="Facebook">
+  </a>
+
+  <!-- Opción C: Con Icono -->
+  <a href="mailto:administracion@siproysac.com" class="circulo-item">
+    <img src="imagenes/icono_ubicacion_blanco.png" alt="ubicación">
+  </a>
+</div>
+            <div class="footer-grid">
+                <div class="footer-caja-imagen">
+                    <img src="imagenes/ubi.png" alt="Footer Img">
+                </div>
+                <div class="footer-texto">
+                    <p>Soluciones eléctricas integrales para empresas y proyectos de gran envergadura a nivel nacional.</p>
+                    <p>Comprometidos con la excelencia operativa y normativas vigentes.</p>
+                </div>
+                <div class="footer-texto">
+                    <p><strong>Contacto:</strong>  administracion@siproysac.com / siproy.sac@gmail.com</p>
+                    <p><strong>Teléfono:</strong> +51 917 743 115</p>
+                    <p><strong>Dirección:</strong> Oficina principal: Jr. Santos Chocano 148, San Juan de Miraflores – Lima / Sucursal: MzA. P Lote. 17 COO. Almirante Miguel Grau Pisco - ICa</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+            </div>
+        </div>
+    </footer>
+
+    </body>
+</html>
